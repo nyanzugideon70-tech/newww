@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en" class="bg-background">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Volunteer — Ghabhi Foundation</title>
+  <meta name="description" content="Give your time and talent. Join Ghabhi Foundation as a volunteer and help transform lives." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <div class="topbar">
+    <div class="container">
+      <span>Developed by <strong>Gideon Nyanzu</strong></span>
+      <span class="topbar-right">Index No: <strong>Bc/ITD/25/026</strong></span>
+    </div>
+  </div>
+
+  <header class="nav">
+    <div class="container">
+      <a href="index.html" class="brand">
+        <img src="LOGO.png" alt="" style="width: 60px;">
+        <span class="brand-text">
+          <span class="name">Ghabhi Foundation</span>
+          <span class="tag">Hope &middot; Dignity &middot; Change</span>
+        </span>
+      </a>
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" />
+      <label for="nav-toggle" class="nav-toggle-label" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </label>
+      <ul class="menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="projects.html">Programs</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="volunteer.html" class="active">Volunteer</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="donate.html" class="btn-donate">Donate</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <section class="page-head">
+    <h1>Become a Volunteer</h1>
+    <p>Your time, skills and heart can change the course of someone&apos;s life. Join our family of changemakers.</p>
+  </section>
+
+  <!-- Why volunteer -->
+  <section class="section">
+    <div class="container">
+      <div class="split">
+        <div class="img-wrap"><img src="volunteer.png" alt="Volunteers distributing food and supplies" /></div>
+        <div>
+          <span class="kicker">Why Volunteer</span>
+          <h2>Give a Little, Change a Lot</h2>
+          <p>Volunteers are the beating heart of Ghabhi Foundation. Whether you have an hour a week or a month to spare, your contribution makes a tangible difference in the lives of real people.</p>
+          <ul class="check-list">
+            <li>Work directly with communities on meaningful projects</li>
+            <li>Gain hands-on experience and lifelong friendships</li>
+            <li>Flexible roles for every skill set and schedule</li>
+            <li>Receive training, support and a certificate of service</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Opportunities -->
+  <section class="section soft">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Ways to Help</span>
+        <h2>Volunteer Opportunities</h2>
+        <p>Find the role that fits your passion and availability.</p>
+      </div>
+      <div class="grid-3">
+        <div class="value">
+          <div class="ico">&#128218;</div>
+          <h3>Teaching &amp; Mentoring</h3>
+          <p>Support students with lessons, tutoring and mentorship in our education centres.</p>
+        </div>
+        <div class="value">
+          <div class="ico">&#128137;</div>
+          <h3>Health Outreach</h3>
+          <p>Assist medical teams at mobile clinics and community health awareness drives.</p>
+        </div>
+        <div class="value">
+          <div class="ico">&#128296;</div>
+          <h3>Field Projects</h3>
+          <p>Help build schools, install water systems and improve community infrastructure.</p>
+        </div>
+        <div class="value">
+          <div class="ico">&#128241;</div>
+          <h3>Digital &amp; Media</h3>
+          <p>Lend your design, writing or social media skills to amplify our mission online.</p>
+        </div>
+        <div class="value">
+          <div class="ico">&#127881;</div>
+          <h3>Events &amp; Fundraising</h3>
+          <p>Organise and support fundraising events that power our programs.</p>
+        </div>
+        <div class="value">
+          <div class="ico">&#129504;</div>
+          <h3>Skilled Advisory</h3>
+          <p>Offer professional expertise in law, finance, IT or management on a pro-bono basis.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sign up form -->
+  <section class="section">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Ready to Start?</span>
+        <h2>Volunteer Sign-Up Form</h2>
+        <p>Fill in your details and our team will reach out with next steps.</p>
+      </div>
+      <div class="form-card" style="max-width: 720px; margin: 0 auto;">
+        <form onsubmit="return false">
+          <div class="form-row">
+            <div class="field">
+              <label for="v-first">First Name</label>
+              <input type="text" id="v-first" placeholder="John" required />
+            </div>
+            <div class="field">
+              <label for="v-last">Last Name</label>
+              <input type="text" id="v-last" placeholder="Doe" required />
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="field">
+              <label for="v-email">Email Address</label>
+              <input type="email" id="v-email" placeholder="you@example.com" required />
+            </div>
+            <div class="field">
+              <label for="v-phone">Phone Number</label>
+              <input type="tel" id="v-phone" placeholder="+233 00 000 0000" />
+            </div>
+          </div>
+          <div class="field">
+            <label for="v-role">Gender</label>
+            <select id="v-role">
+              <option>Male</option>
+              <option>Female</option>
+              <option>Prefer not to say</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="v-availability">Availability</label>
+            <select id="v-availability">
+              <option>A few hours a week</option>
+              <option>Weekends only</option>
+              <option>Full-time</option>
+              <option>One-off events</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="v-msg">Skills</label>
+            <textarea id="v-msg" placeholder="Tell us a little about what you can do..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width:100%;">Join our Team</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="brand">
+            <img src="LOGO.png" alt="" style="width: 30px;">
+            <span class="brand-text"><span class="name">Ghabhi Foundation</span></span>
+          </a>
+          <p>Turning compassion into lasting change for communities that need it most.</p>
+        </div>
+        <div>
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="projects.html">Programs</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="volunteer.html">Volunteer</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Get Involved</h4>
+          <ul>
+            <li><a href="donate.html">Donate</a></li>
+            <li><a href="volunteer.html">Volunteer</a></li>
+            <li><a href="contact.html">Partner With Us</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Stay Updated</h4>
+          <p>Subscribe for stories of impact and updates from the field.</p>
+          <form class="newsletter" onsubmit="return false">
+            <input type="email" placeholder="Your email address" aria-label="Email address" />
+            <button type="submit">Join</button>
+          </form>
+        </div>
+      </div>
+      <div class="back-to-top-container">
+        <a href="#top" class="back-to-top">
+          Back to Top
+        </a>
+    </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 Ghabhi Foundation. All rights reserved.</span>
+        <span class="credit">Developed by <strong>Gideon Nyanzu</strong> &middot; Bc/ITD/25/026</span>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
